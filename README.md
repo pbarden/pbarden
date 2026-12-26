@@ -37,8 +37,6 @@
   collection, with a filterable dashboard and aggregate stats.
 - **[resume_builder](https://github.com/pbarden/resume_builder)** — A Python-based tool for
   building a better resume template.
-- **[newsite](https://github.com/pbarden/newsite)** — Early-stage Shopify-style storefront clone
-  built with Python + Django.
 - **[papier_mache](https://github.com/pbarden/papier_mache)** — A Shopify theme built on
   Bootstrap with a paper-inspired UI.
 
