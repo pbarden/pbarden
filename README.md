@@ -27,9 +27,6 @@
 - **[globetrotter](https://github.com/pbarden/globetrotter)** — "Radio Free Moon," an interactive
   3D music exploration experience: a low-poly wireframe globe you scroll through to browse and
   play a curated music collection by genre.
-- **[tarot-reader](https://github.com/pbarden/tarot-reader)** — "Arcanum Magni Operis," a reading
-  app for a custom 186-card alchemical tarot deck, with its own spread mechanics, a deck editor,
-  and a journal that snapshots each reading (including the sky at the moment it was saved). 
 
 ## Web Apps & Sites
 
